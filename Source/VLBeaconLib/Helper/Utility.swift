@@ -43,7 +43,7 @@ internal class Utility {
     }
     ///- Returns: current time stamp in string format in the Eastern Standard Time (EST)
     func getCurrentTimestampInEST() -> String {
-        let estTimeZone = TimeZone(abbreviation: "EST")!
+        let estTimeZone = TimeZone(abbreviation: "EST")
         
         let currentDate = Date()
         
