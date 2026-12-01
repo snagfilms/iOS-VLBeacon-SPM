@@ -109,7 +109,7 @@ public struct UserBeaconEventStruct {
         // Prefer explicit caller overrides when provided (feature branch API).
         self.pfm = pfm ?? Utility.sharedInstance.getPlatform()
         self.appversion = appversion ?? Utility.sharedInstance.getAppVersion()
-        self.etstamp = etstamp ?? Utility.sharedInstance.getCurrentTimestampInGMT()
+        self.etstamp = etstamp ?? Utility.sharedInstance.getCurrentTimestampInEST()
         self.environment = environment ?? beaconInstance.environment
         self.ref = ""
         self.url = ""
