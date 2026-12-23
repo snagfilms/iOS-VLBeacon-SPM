@@ -46,7 +46,7 @@ extension VLBeacon {
       eventName: eventName,
       source: source,
       pageid: pageId,
-      eventData: payload.toDictionary()
+      eventData: AnalyticsPIISanitizer.sanitize(payload.toDictionary())
     )
   }
 
@@ -84,8 +84,8 @@ extension VLBeacon {
       appversion: appversion,
       source: source,
       pageid: pageid,
-      eventData: eventData,
-      additionalData: additionalData,
+      eventData: AnalyticsPIISanitizer.sanitize(eventData),
+      additionalData: AnalyticsPIISanitizer.sanitize(additionalData),
       tokenIdentity: tokenIdentity
     )
     triggerBeaconEvent(event, userMergedForAnonymousId: userMergedForAnonymousId)

@@ -115,8 +115,8 @@ public struct UserBeaconEventStruct {
         self.url = ""
         
         // Dictionary form avoids EXC_BAD_ACCESS when crossing dynamic VLBeaconLib boundary.
-        self.eventdata = eventData
-        self.additionaldata = additionalData
+        self.eventdata = AnalyticsPIISanitizer.sanitize(eventData)
+        self.additionaldata = AnalyticsPIISanitizer.sanitize(additionalData)
     }
 }
 
